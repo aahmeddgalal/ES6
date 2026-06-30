@@ -5,10 +5,10 @@
 // First Try
 let test = function () {
     document.getElementById('show').innerHTML = this;
-}
+} 
 
 // Window Object Called The Function
-window.onload = test;
+window.onload = test; 
 
 // Button Object Called The Function
 document.getElementById('button').addEventListener('click', test);

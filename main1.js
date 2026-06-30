@@ -17,10 +17,7 @@ var
     const
         - Block Scope
         - Cannot be redeclared
-        - Cannot assign new value
-        - When you call variable before declare it let will return error which is more logical
+        - Cannot assign new value IMPORTANT
+        - When you call variable before declare it will return error which is more logical
         - It doesn't generates property with the name of the variable inside the window object and it will return undefined
-
-
 */
-

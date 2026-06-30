@@ -39,7 +39,7 @@ console.log(customArray);
 // Third Example
 
 let arrayOne = [1, 2, 3],
-    arrayTwo = [...arrayOne];
+    arrayTwo = [...arrayOne]; // Shalow Copy
 
 arrayTwo.push(4);
 
